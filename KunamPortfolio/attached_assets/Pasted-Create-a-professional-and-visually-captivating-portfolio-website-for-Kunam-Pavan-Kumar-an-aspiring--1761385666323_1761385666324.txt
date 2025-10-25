@@ -1,0 +1,48 @@
+Create a professional and visually captivating portfolio website for Kunam Pavan Kumar, an aspiring IT professional and software developer. The website must be built entirely with plain HTML and CSS only, without using JavaScript or any framework. It should reflect a modern, technical, and innovative personality suitable for someone starting a career in the IT field. The color theme should primarily revolve around different shades of green, symbolizing growth, technology, and energy, combined with soft white and dark gray tones for contrast and clarity.
+
+The website should have smooth, green-based animations that flow naturally — representing the idea of continuous improvement and learning. These animations must include increase and decrease effects, such as gentle scaling (zoom in and out), glowing transitions, or gradient movements that flow like energy waves across the screen. Every animation should be subtle and professional, giving a sense of motion and life without being distracting. Use CSS keyframe animations for these effects, maintaining performance and smoothness. For example, the main image in the hero section can slowly zoom in and out using a scale animation, while the headings or background gradients can have a soft flowing animation mimicking light movement.
+
+The homepage should immediately catch the visitor’s attention with an impressive hero section. On the left side, display Kunam Pavan Kumar’s name in large, bold typography with a glowing green underline or animated gradient effect that passes through the text. Beneath it, include a concise summary describing his career objective:
+
+“Seeking an entry-level software development role to apply academic programming skills in active projects, aiming to learn from experienced professionals and contribute effectively to innovative solutions.”
+
+On the right side of the hero section, include an inspiring IT-related image — perhaps a background that features circuit patterns, a futuristic digital workspace, or abstract technology shapes in green hues. This image should have a slight pulsing or zooming animation using only CSS transforms. Add a soft green overlay gradient to make the design cohesive.
+
+Below the hero section, include an About section that briefly tells who he is — a passionate learner, adaptable and enthusiastic about technology. Highlight personal strengths such as adaptability, problem-solving, quick learning, and enthusiasm. Present this with minimalistic icons or visual markers styled purely in CSS (no external libraries), maintaining a consistent green glow when hovered.
+
+Next, include an Education section styled as clean cards or timelines, showing:
+
+10th standard — Sri Sai High School (2019–2022)
+
+Intermediate in MPC — Sri Chaitanya College of Education (2022–2024)
+
+Each card should slightly scale up or glow on hover, using the green animation theme to maintain unity throughout the site.
+
+Follow this with a Skills section that visually displays proficiency levels in programming languages — C, Python, and Java — all marked as “Intermediate.” Instead of static text, use animated skill bars that fill horizontally from 0% to a target width when the page loads. These bars should have a gradient green fill that flows dynamically, giving a sense of growth and movement. Label each skill clearly with the name and level above the bar. Add soft shadows and rounded corners for a modern, friendly appearance.
+
+The Achievements section should list important accomplishments such as:
+
+Chekhumuki talent test certificate for improving general knowledge.
+
+Participation certificate in IoT workshop club for a 5-day seminar about IoT devices.
+
+Participation in Strides Fest conducted by Pragati Engineering College.
+
+Each achievement can appear inside small glowing boxes or cards with light green borders. When hovered, each box could slightly brighten or scale up — symbolizing achievement and recognition.
+
+Then add a Projects section highlighting the IoT Workshop project completed in Pragati Engineering College in October 2025. Explain that Pavan Kumar played a major role in the development of the project and received appreciations and good marks. Include a small placeholder image or illustration symbolizing IoT devices or innovation. Keep the same animation theme — perhaps a slow-moving gradient background across the project card.
+
+At the bottom, include a Contact section with a professional layout that displays:
+
+Email: pavankumarreddykunam@gmail.com
+
+Location: Nellore, Andhra Pradesh
+Optionally, include a “Download Resume” button styled with a glowing green hover effect and a soft pulsing border animation. This button should be the visual highlight of the section.
+
+The footer can include a small copyright note and optionally a link to an online resume or portfolio.
+
+The overall visual identity must be clean, futuristic, and vibrant, representing an IT professional ready to step into the industry. The background can feature soft gradients transitioning between deep green and black, giving a digital and modern feeling. All animations must be handled using CSS @keyframes and should follow an “increase and decrease” rhythm — smoothly scaling, glowing, or moving back and forth — never abrupt or harsh.
+
+Every section should maintain balance between professionalism and creativity. Typography should be modern and readable (like Poppins, Roboto, or Lato). Headings can be bold and slightly larger with subtle green glowing effects, while body text should remain simple and easy to read in dark gray or white. Ensure all designs are fully responsive, adapting well to mobile, tablet, and desktop screens using CSS Flexbox or Grid only.
+
+Finally, the entire portfolio should give the impression of intelligence, ambition, and growth — reflecting Kunam Pavan Kumar’s journey as a passionate learner and future IT developer. The green flow of animations and colors should create an inspiring and impressive experience that leaves visitors with a lasting impression of professionalism and creativity — all achieved using only HTML and CSS.
